@@ -32,7 +32,7 @@
     "crypto": "^1.0.1",
     "adm-zip": "^0.5.16",
     "cheerio": "^1.0.0-rc.12",
-    "cookie": "^0.5.0",
+    "cookie": "^1.1.1",
     "dotenv": "*",
     "events": "^3.3.0",
     "express": "^4.19.2",
